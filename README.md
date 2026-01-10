@@ -1,2 +1,3 @@
 Git Tutorial
-Sarang Kothai
+Sarang Kothari
+UChicago Student Resource Guide
